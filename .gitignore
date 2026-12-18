@@ -1,0 +1,22 @@
+
+# Environment variables
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# PostgreSQL data
+data/
+*.dump
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
