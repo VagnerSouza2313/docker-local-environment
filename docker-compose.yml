@@ -1,4 +1,4 @@
-
+name: postgres-local
 services:
   postgres:
     image: postgres:16
@@ -34,5 +34,4 @@ volumes:
 
 networks:
   backend-network:
-    name: backend-network
     driver: bridge
